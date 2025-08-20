@@ -1,0 +1,12 @@
+{
+  "suffix_patterns": [
+    {"pattern": "ነት$", "replace": ""},
+    {"pattern": "ዎች$", "replace": ""}
+  ],
+  "prefix_patterns": [
+    {"pattern": "^የ", "replace": ""}
+  ],
+  "char_map": {
+    "ጻ": "ጽ"
+  }
+}
