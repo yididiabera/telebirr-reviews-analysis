@@ -50,3 +50,8 @@ logs/
 
 # BERTopic cache
 *.joblib
+# Large model files
+data/bertopic_model.pkl
+*.pkl
+*.joblib
+models/
