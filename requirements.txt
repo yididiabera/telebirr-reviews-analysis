@@ -17,3 +17,4 @@ matplotlib==3.9.2
 emoji==2.12.1
 pillow==10.4.0
 torch
+transformers==4.41.2

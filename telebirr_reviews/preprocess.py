@@ -231,13 +231,11 @@ def test_functions():
         "እና ነው እዚህ ላይ እስከ - testing Amharic stopwords"
     ]
 
-    # Join all texts into a single string (input)
     combined_input = " ".join(test_texts)
     
     print("=== COMBINED INPUT ===")
     print(f"'{combined_input}'\n")
 
-    # Apply all cleaning steps to the single, combined input
     after_contractions = handle_contractions(combined_input)
     after_numbers = normalize_numbers(after_contractions)
     after_emojis = handle_emojis(after_numbers)
